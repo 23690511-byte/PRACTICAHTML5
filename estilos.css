@@ -1,0 +1,115 @@
+/* estilos.css */
+
+body {
+    font-family: Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+#contenedor {
+    width: 1000px;
+    margin: auto;
+    border: 1px solid #ccc;
+}
+
+header {
+    width: 100%;
+    height: 150px;
+}
+
+#logo {
+    width: 200px;
+    height: 150px;
+    float: left;
+    text-align: center;
+    background: #f7e600;
+}
+
+#slogan {
+    width: 800px;
+    height: 150px;
+    float: left;
+    background: #c8f8ce;
+    text-align: center;
+    padding-top: 20px;
+}
+
+nav {
+    background-color: #a0522d;
+    padding: 10px;
+    text-align: center;
+    clear: both;
+}
+
+nav a {
+    text-decoration: none;
+    margin: 15px;
+    color: white;
+    font-weight: bold;
+}
+
+aside {
+    background-color: red;
+    width: 200px;
+    height: 400px;
+    float: left;
+    color: white;
+    padding: 10px;
+    box-sizing: border-box;
+}
+
+section {
+    background-color: white;
+    width: 800px;
+    height: 400px;
+    float: left;
+    padding: 15px;
+    box-sizing: border-box;
+    overflow: auto;
+}
+
+footer {
+    background-color: black;
+    color: white;
+    clear: both;
+    text-align: center;
+    padding: 10px;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: auto;
+}
+
+/* Estilos para la página multimedia */
+.videos {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+iframe {
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+    max-width: 100%;
+}
+
+/* Estilos para la tabla de canciones */
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th,
+td {
+    border: 1px solid black;
+    padding: 8px;
+    text-align: center;
+}
+
+th {
+    background-color: #f2f2f2;
+}
